@@ -1,0 +1,3833 @@
+{
+  "version": "FIX.4.4",
+  "fields": {
+    "1": {
+      "name": "Account",
+      "type": "String"
+    },
+    "2": {
+      "name": "AdvId",
+      "type": "String"
+    },
+    "3": {
+      "name": "AdvRefID",
+      "type": "String"
+    },
+    "4": {
+      "name": "AdvSide",
+      "type": "char"
+    },
+    "5": {
+      "name": "AdvTransType",
+      "type": "String"
+    },
+    "6": {
+      "name": "AvgPx",
+      "type": "Price"
+    },
+    "7": {
+      "name": "BeginSeqNo",
+      "type": "SeqNum"
+    },
+    "8": {
+      "name": "BeginString",
+      "type": "String"
+    },
+    "9": {
+      "name": "BodyLength",
+      "type": "Length"
+    },
+    "10": {
+      "name": "CheckSum",
+      "type": "String"
+    },
+    "11": {
+      "name": "ClOrdID",
+      "type": "String"
+    },
+    "12": {
+      "name": "Commission",
+      "type": "Amt"
+    },
+    "13": {
+      "name": "CommType",
+      "type": "char"
+    },
+    "14": {
+      "name": "CumQty",
+      "type": "Qty"
+    },
+    "15": {
+      "name": "Currency",
+      "type": "Currency"
+    },
+    "16": {
+      "name": "EndSeqNo",
+      "type": "SeqNum"
+    },
+    "17": {
+      "name": "ExecID",
+      "type": "String"
+    },
+    "18": {
+      "name": "ExecInst",
+      "type": "MultipleValueString",
+      "values": {
+        "1": "Not Held",
+        "2": "Work",
+        "3": "Go Along",
+        "4": "Over the Day",
+        "5": "Held",
+        "6": "Participate Don't Initiate",
+        "7": "Strict Scale",
+        "8": "Try to Scale",
+        "9": "Stay on Bid Side",
+        "0": "Stay on Offer Side",
+        "A": "No Cross",
+        "B": "OK to Cross",
+        "C": "Call First",
+        "D": "Percent of Volume"
+      }
+    },
+    "19": {
+      "name": "ExecRefID",
+      "type": "String"
+    },
+    "21": {
+      "name": "HandlInst",
+      "type": "char",
+      "values": {
+        "1": "Automated execution order, private",
+        "2": "Automated execution order, public",
+        "3": "Manual order, best execution"
+      }
+    },
+    "22": {
+      "name": "SecurityIDSource",
+      "type": "String",
+      "values": {
+        "1": "CUSIP",
+        "2": "SEDOL",
+        "3": "QUIK",
+        "4": "ISIN",
+        "5": "RIC",
+        "8": "Exchange Symbol"
+      }
+    },
+    "23": {
+      "name": "IOIID",
+      "type": "String"
+    },
+    "25": {
+      "name": "IOIQltyInd",
+      "type": "char"
+    },
+    "26": {
+      "name": "IOIRefID",
+      "type": "String"
+    },
+    "27": {
+      "name": "IOIQty",
+      "type": "String"
+    },
+    "28": {
+      "name": "IOITransType",
+      "type": "char"
+    },
+    "29": {
+      "name": "LastCapacity",
+      "type": "char"
+    },
+    "30": {
+      "name": "LastMkt",
+      "type": "Exchange"
+    },
+    "31": {
+      "name": "LastPx",
+      "type": "Price"
+    },
+    "32": {
+      "name": "LastQty",
+      "type": "Qty"
+    },
+    "33": {
+      "name": "NoLinesOfText",
+      "type": "NumInGroup"
+    },
+    "34": {
+      "name": "MsgSeqNum",
+      "type": "SeqNum"
+    },
+    "35": {
+      "name": "MsgType",
+      "type": "String",
+      "values": {
+        "0": "Heartbeat",
+        "1": "Test Request",
+        "2": "Resend Request",
+        "3": "Reject",
+        "4": "Sequence Reset",
+        "5": "Logout",
+        "8": "Execution Report",
+        "9": "Order Cancel Reject",
+        "A": "Logon",
+        "B": "News",
+        "C": "Email",
+        "D": "New Order - Single",
+        "E": "New Order - List",
+        "F": "Order Cancel Request",
+        "G": "Order Cancel/Replace Request",
+        "H": "Order Status Request",
+        "J": "Allocation Instruction",
+        "K": "List Cancel Request",
+        "V": "Market Data Request",
+        "W": "Market Data - Snapshot/Full Refresh",
+        "X": "Market Data - Incremental Refresh",
+        "Y": "Market Data Request Reject",
+        "j": "Business Message Reject"
+      }
+    },
+    "36": {
+      "name": "NewSeqNo",
+      "type": "SeqNum"
+    },
+    "37": {
+      "name": "OrderID",
+      "type": "String"
+    },
+    "38": {
+      "name": "OrderQty",
+      "type": "Qty"
+    },
+    "39": {
+      "name": "OrdStatus",
+      "type": "char",
+      "values": {
+        "0": "New",
+        "1": "Partially Filled",
+        "2": "Filled",
+        "3": "Done for Day",
+        "4": "Canceled",
+        "5": "Replaced",
+        "6": "Pending Cancel",
+        "7": "Stopped",
+        "8": "Rejected",
+        "9": "Suspended",
+        "A": "Pending New",
+        "B": "Calculated",
+        "C": "Expired",
+        "D": "Accepted for Bidding",
+        "E": "Pending Replace"
+      }
+    },
+    "40": {
+      "name": "OrdType",
+      "type": "char",
+      "values": {
+        "1": "Market",
+        "2": "Limit",
+        "3": "Stop",
+        "4": "Stop Limit",
+        "5": "Market On Close",
+        "6": "With Or Without",
+        "7": "Limit Or Better",
+        "8": "Limit With Or Without",
+        "9": "On Basis",
+        "A": "On Close",
+        "B": "Limit On Close",
+        "C": "Forex Market",
+        "D": "Previously Quoted",
+        "E": "Previously Indicated",
+        "F": "Forex Limit",
+        "G": "Forex Swap",
+        "H": "Forex Previously Quoted",
+        "P": "Pegged"
+      }
+    },
+    "41": {
+      "name": "OrigClOrdID",
+      "type": "String"
+    },
+    "42": {
+      "name": "OrigTime",
+      "type": "UTCTimestamp"
+    },
+    "43": {
+      "name": "PossDupFlag",
+      "type": "Boolean",
+      "values": {
+        "Y": "Yes",
+        "N": "No"
+      }
+    },
+    "44": {
+      "name": "Price",
+      "type": "Price"
+    },
+    "45": {
+      "name": "RefSeqNum",
+      "type": "SeqNum"
+    },
+    "48": {
+      "name": "SecurityID",
+      "type": "String"
+    },
+    "49": {
+      "name": "SenderCompID",
+      "type": "String"
+    },
+    "50": {
+      "name": "SenderSubID",
+      "type": "String"
+    },
+    "52": {
+      "name": "SendingTime",
+      "type": "UTCTimestamp"
+    },
+    "53": {
+      "name": "Quantity",
+      "type": "Qty"
+    },
+    "54": {
+      "name": "Side",
+      "type": "char",
+      "values": {
+        "1": "Buy",
+        "2": "Sell",
+        "3": "Buy Minus",
+        "4": "Sell Plus",
+        "5": "Sell Short",
+        "6": "Sell Short Exempt",
+        "7": "Undisclosed",
+        "8": "Cross",
+        "9": "Cross Short",
+        "A": "Cross Short Exempt",
+        "B": "As Defined",
+        "C": "Opposite"
+      }
+    },
+    "55": {
+      "name": "Symbol",
+      "type": "String"
+    },
+    "56": {
+      "name": "TargetCompID",
+      "type": "String"
+    },
+    "57": {
+      "name": "TargetSubID",
+      "type": "String"
+    },
+    "58": {
+      "name": "Text",
+      "type": "String"
+    },
+    "59": {
+      "name": "TimeInForce",
+      "type": "char",
+      "values": {
+        "0": "Day",
+        "1": "Good Till Cancel (GTC)",
+        "2": "At the Opening (OPG)",
+        "3": "Immediate Or Cancel (IOC)",
+        "4": "Fill Or Kill (FOK)",
+        "5": "Good Till Crossing (GTX)",
+        "6": "Good Till Date (GTD)",
+        "7": "At the Close"
+      }
+    },
+    "60": {
+      "name": "TransactTime",
+      "type": "UTCTimestamp"
+    },
+    "61": {
+      "name": "Urgency",
+      "type": "char"
+    },
+    "62": {
+      "name": "ValidUntilTime",
+      "type": "UTCTimestamp"
+    },
+    "63": {
+      "name": "SettlType",
+      "type": "char"
+    },
+    "64": {
+      "name": "SettlDate",
+      "type": "LocalMktDate"
+    },
+    "65": {
+      "name": "SymbolSfx",
+      "type": "String"
+    },
+    "66": {
+      "name": "ListID",
+      "type": "String"
+    },
+    "67": {
+      "name": "ListSeqNo",
+      "type": "int"
+    },
+    "68": {
+      "name": "TotNoOrders",
+      "type": "int"
+    },
+    "69": {
+      "name": "ListExecInst",
+      "type": "String"
+    },
+    "70": {
+      "name": "AllocID",
+      "type": "String"
+    },
+    "71": {
+      "name": "AllocTransType",
+      "type": "char"
+    },
+    "72": {
+      "name": "RefAllocID",
+      "type": "String"
+    },
+    "73": {
+      "name": "NoOrders",
+      "type": "NumInGroup"
+    },
+    "74": {
+      "name": "AvgPxPrecision",
+      "type": "int"
+    },
+    "75": {
+      "name": "TradeDate",
+      "type": "LocalMktDate"
+    },
+    "77": {
+      "name": "PositionEffect",
+      "type": "char"
+    },
+    "78": {
+      "name": "NoAllocs",
+      "type": "NumInGroup"
+    },
+    "79": {
+      "name": "AllocAccount",
+      "type": "String"
+    },
+    "80": {
+      "name": "AllocQty",
+      "type": "Qty"
+    },
+    "81": {
+      "name": "ProcessCode",
+      "type": "char"
+    },
+    "82": {
+      "name": "NoRpts",
+      "type": "int"
+    },
+    "83": {
+      "name": "RptSeq",
+      "type": "int"
+    },
+    "84": {
+      "name": "CxlQty",
+      "type": "Qty"
+    },
+    "85": {
+      "name": "NoDlvyInst",
+      "type": "NumInGroup"
+    },
+    "87": {
+      "name": "AllocStatus",
+      "type": "int"
+    },
+    "88": {
+      "name": "AllocRejCode",
+      "type": "int"
+    },
+    "89": {
+      "name": "Signature",
+      "type": "data"
+    },
+    "90": {
+      "name": "SecureDataLen",
+      "type": "Length"
+    },
+    "91": {
+      "name": "SecureData",
+      "type": "data"
+    },
+    "93": {
+      "name": "SignatureLength",
+      "type": "Length"
+    },
+    "94": {
+      "name": "EmailType",
+      "type": "char"
+    },
+    "95": {
+      "name": "RawDataLength",
+      "type": "Length"
+    },
+    "96": {
+      "name": "RawData",
+      "type": "data"
+    },
+    "97": {
+      "name": "PossResend",
+      "type": "Boolean",
+      "values": {
+        "Y": "Yes",
+        "N": "No"
+      }
+    },
+    "98": {
+      "name": "EncryptMethod",
+      "type": "int"
+    },
+    "99": {
+      "name": "StopPx",
+      "type": "Price"
+    },
+    "100": {
+      "name": "ExDestination",
+      "type": "Exchange"
+    },
+    "102": {
+      "name": "CxlRejReason",
+      "type": "int"
+    },
+    "103": {
+      "name": "OrdRejReason",
+      "type": "int"
+    },
+    "104": {
+      "name": "IOIQualifier",
+      "type": "char"
+    },
+    "106": {
+      "name": "Issuer",
+      "type": "String"
+    },
+    "107": {
+      "name": "SecurityDesc",
+      "type": "String"
+    },
+    "108": {
+      "name": "HeartBtInt",
+      "type": "int"
+    },
+    "110": {
+      "name": "MinQty",
+      "type": "Qty"
+    },
+    "111": {
+      "name": "MaxFloor",
+      "type": "Qty"
+    },
+    "112": {
+      "name": "TestReqID",
+      "type": "String"
+    },
+    "113": {
+      "name": "ReportToExch",
+      "type": "Boolean",
+      "values": {
+        "Y": "Yes",
+        "N": "No"
+      }
+    },
+    "114": {
+      "name": "LocateReqd",
+      "type": "Boolean"
+    },
+    "115": {
+      "name": "OnBehalfOfCompID",
+      "type": "String"
+    },
+    "116": {
+      "name": "OnBehalfOfSubID",
+      "type": "String"
+    },
+    "117": {
+      "name": "QuoteID",
+      "type": "String"
+    },
+    "118": {
+      "name": "NetMoney",
+      "type": "Amt"
+    },
+    "119": {
+      "name": "SettlCurrAmt",
+      "type": "Amt"
+    },
+    "120": {
+      "name": "SettlCurrency",
+      "type": "Currency"
+    },
+    "121": {
+      "name": "ForexReq",
+      "type": "Boolean"
+    },
+    "122": {
+      "name": "OrigSendingTime",
+      "type": "UTCTimestamp"
+    },
+    "123": {
+      "name": "GapFillFlag",
+      "type": "Boolean"
+    },
+    "124": {
+      "name": "NoExecs",
+      "type": "NumInGroup"
+    },
+    "126": {
+      "name": "ExpireTime",
+      "type": "UTCTimestamp"
+    },
+    "127": {
+      "name": "DKReason",
+      "type": "char"
+    },
+    "128": {
+      "name": "DeliverToCompID",
+      "type": "String"
+    },
+    "129": {
+      "name": "DeliverToSubID",
+      "type": "String"
+    },
+    "130": {
+      "name": "IOINaturalFlag",
+      "type": "Boolean"
+    },
+    "131": {
+      "name": "QuoteReqID",
+      "type": "String"
+    },
+    "132": {
+      "name": "BidPx",
+      "type": "Price"
+    },
+    "133": {
+      "name": "OfferPx",
+      "type": "Price"
+    },
+    "134": {
+      "name": "BidSize",
+      "type": "Qty"
+    },
+    "135": {
+      "name": "OfferSize",
+      "type": "Qty"
+    },
+    "136": {
+      "name": "NoMiscFees",
+      "type": "NumInGroup"
+    },
+    "137": {
+      "name": "MiscFeeAmt",
+      "type": "Amt"
+    },
+    "138": {
+      "name": "MiscFeeCurr",
+      "type": "Currency"
+    },
+    "139": {
+      "name": "MiscFeeType",
+      "type": "char"
+    },
+    "140": {
+      "name": "PrevClosePx",
+      "type": "Price"
+    },
+    "141": {
+      "name": "ResetSeqNumFlag",
+      "type": "Boolean",
+      "values": {
+        "Y": "Yes",
+        "N": "No"
+      }
+    },
+    "142": {
+      "name": "SenderLocationID",
+      "type": "String"
+    },
+    "143": {
+      "name": "TargetLocationID",
+      "type": "String"
+    },
+    "144": {
+      "name": "OnBehalfOfLocationID",
+      "type": "String"
+    },
+    "145": {
+      "name": "DeliverToLocationID",
+      "type": "String"
+    },
+    "146": {
+      "name": "NoRelatedSym",
+      "type": "NumInGroup"
+    },
+    "147": {
+      "name": "Subject",
+      "type": "String"
+    },
+    "148": {
+      "name": "Headline",
+      "type": "String"
+    },
+    "149": {
+      "name": "URLLink",
+      "type": "String"
+    },
+    "150": {
+      "name": "ExecType",
+      "type": "char",
+      "values": {
+        "0": "New",
+        "1": "Partial Fill",
+        "2": "Fill",
+        "3": "Done for Day",
+        "4": "Canceled",
+        "5": "Replaced",
+        "6": "Pending Cancel",
+        "7": "Stopped",
+        "8": "Rejected",
+        "9": "Suspended",
+        "A": "Pending New",
+        "B": "Calculated",
+        "C": "Expired",
+        "D": "Restated",
+        "E": "Pending Replace",
+        "F": "Trade",
+        "G": "Trade Correct",
+        "H": "Trade Cancel",
+        "I": "Order Status"
+      }
+    },
+    "151": {
+      "name": "LeavesQty",
+      "type": "Qty"
+    },
+    "152": {
+      "name": "CashOrderQty",
+      "type": "Qty"
+    },
+    "153": {
+      "name": "AllocAvgPx",
+      "type": "Price"
+    },
+    "154": {
+      "name": "AllocNetMoney",
+      "type": "Amt"
+    },
+    "155": {
+      "name": "SettlCurrFxRate",
+      "type": "float"
+    },
+    "156": {
+      "name": "SettlCurrFxRateCalc",
+      "type": "char"
+    },
+    "157": {
+      "name": "NumDaysInterest",
+      "type": "int"
+    },
+    "158": {
+      "name": "AccruedInterestRate",
+      "type": "Percentage"
+    },
+    "159": {
+      "name": "AccruedInterestAmt",
+      "type": "Amt"
+    },
+    "160": {
+      "name": "SettlInstMode",
+      "type": "char"
+    },
+    "161": {
+      "name": "AllocText",
+      "type": "String"
+    },
+    "162": {
+      "name": "SettlInstID",
+      "type": "String"
+    },
+    "163": {
+      "name": "SettlInstTransType",
+      "type": "char"
+    },
+    "164": {
+      "name": "EmailThreadID",
+      "type": "String"
+    },
+    "165": {
+      "name": "SettlInstSource",
+      "type": "char"
+    },
+    "167": {
+      "name": "SecurityType",
+      "type": "String"
+    },
+    "168": {
+      "name": "EffectiveTime",
+      "type": "UTCTimestamp"
+    },
+    "169": {
+      "name": "StandInstDbType",
+      "type": "int"
+    },
+    "170": {
+      "name": "StandInstDbName",
+      "type": "String"
+    },
+    "171": {
+      "name": "StandInstDbID",
+      "type": "String"
+    },
+    "172": {
+      "name": "SettlDeliveryType",
+      "type": "int"
+    },
+    "188": {
+      "name": "BidSpotRate",
+      "type": "Price"
+    },
+    "189": {
+      "name": "BidForwardPoints",
+      "type": "PriceOffset"
+    },
+    "190": {
+      "name": "OfferSpotRate",
+      "type": "Price"
+    },
+    "191": {
+      "name": "OfferForwardPoints",
+      "type": "PriceOffset"
+    },
+    "192": {
+      "name": "OrderQty2",
+      "type": "Qty"
+    },
+    "193": {
+      "name": "SettlDate2",
+      "type": "LocalMktDate"
+    },
+    "194": {
+      "name": "LastSpotRate",
+      "type": "Price"
+    },
+    "195": {
+      "name": "LastForwardPoints",
+      "type": "PriceOffset"
+    },
+    "196": {
+      "name": "AllocLinkID",
+      "type": "String"
+    },
+    "197": {
+      "name": "AllocLinkType",
+      "type": "int"
+    },
+    "198": {
+      "name": "SecondaryOrderID",
+      "type": "String"
+    },
+    "199": {
+      "name": "NoIOIQualifiers",
+      "type": "NumInGroup"
+    },
+    "200": {
+      "name": "MaturityMonthYear",
+      "type": "MonthYear"
+    },
+    "201": {
+      "name": "PutOrCall",
+      "type": "int"
+    },
+    "202": {
+      "name": "StrikePrice",
+      "type": "Price"
+    },
+    "203": {
+      "name": "CoveredOrUncovered",
+      "type": "int"
+    },
+    "206": {
+      "name": "OptAttribute",
+      "type": "char"
+    },
+    "207": {
+      "name": "SecurityExchange",
+      "type": "Exchange"
+    },
+    "208": {
+      "name": "NotifyBrokerOfCredit",
+      "type": "Boolean"
+    },
+    "209": {
+      "name": "AllocHandlInst",
+      "type": "int"
+    },
+    "210": {
+      "name": "MaxShow",
+      "type": "Qty"
+    },
+    "211": {
+      "name": "PegOffsetValue",
+      "type": "float"
+    },
+    "212": {
+      "name": "XmlDataLen",
+      "type": "Length"
+    },
+    "213": {
+      "name": "XmlData",
+      "type": "data"
+    },
+    "214": {
+      "name": "SettlInstRefID",
+      "type": "String"
+    },
+    "215": {
+      "name": "NoRoutingIDs",
+      "type": "NumInGroup"
+    },
+    "216": {
+      "name": "RoutingType",
+      "type": "int"
+    },
+    "217": {
+      "name": "RoutingID",
+      "type": "String"
+    },
+    "218": {
+      "name": "Spread",
+      "type": "PriceOffset"
+    },
+    "220": {
+      "name": "BenchmarkCurveCurrency",
+      "type": "Currency"
+    },
+    "221": {
+      "name": "BenchmarkCurveName",
+      "type": "String"
+    },
+    "222": {
+      "name": "BenchmarkCurvePoint",
+      "type": "String"
+    },
+    "223": {
+      "name": "CouponRate",
+      "type": "Percentage"
+    },
+    "224": {
+      "name": "CouponPaymentDate",
+      "type": "LocalMktDate"
+    },
+    "225": {
+      "name": "IssueDate",
+      "type": "LocalMktDate"
+    },
+    "226": {
+      "name": "RepurchaseTerm",
+      "type": "int"
+    },
+    "227": {
+      "name": "RepurchaseRate",
+      "type": "Percentage"
+    },
+    "228": {
+      "name": "Factor",
+      "type": "float"
+    },
+    "229": {
+      "name": "TradeOriginationDate",
+      "type": "LocalMktDate"
+    },
+    "230": {
+      "name": "ExDate",
+      "type": "LocalMktDate"
+    },
+    "231": {
+      "name": "ContractMultiplier",
+      "type": "float"
+    },
+    "232": {
+      "name": "NoStipulations",
+      "type": "NumInGroup"
+    },
+    "233": {
+      "name": "StipulationType",
+      "type": "String"
+    },
+    "234": {
+      "name": "StipulationValue",
+      "type": "String"
+    },
+    "235": {
+      "name": "YieldType",
+      "type": "String"
+    },
+    "236": {
+      "name": "Yield",
+      "type": "Percentage"
+    },
+    "237": {
+      "name": "TotalTakedown",
+      "type": "Amt"
+    },
+    "238": {
+      "name": "Concession",
+      "type": "Amt"
+    },
+    "239": {
+      "name": "RepoCollateralSecurityType",
+      "type": "String"
+    },
+    "240": {
+      "name": "RedemptionDate",
+      "type": "LocalMktDate"
+    },
+    "241": {
+      "name": "UnderlyingCouponPaymentDate",
+      "type": "LocalMktDate"
+    },
+    "242": {
+      "name": "UnderlyingIssueDate",
+      "type": "LocalMktDate"
+    },
+    "243": {
+      "name": "UnderlyingRepoCollateralSecurityType",
+      "type": "String"
+    },
+    "244": {
+      "name": "UnderlyingRepurchaseTerm",
+      "type": "int"
+    },
+    "245": {
+      "name": "UnderlyingRepurchaseRate",
+      "type": "Percentage"
+    },
+    "246": {
+      "name": "UnderlyingFactor",
+      "type": "float"
+    },
+    "247": {
+      "name": "UnderlyingRedemptionDate",
+      "type": "LocalMktDate"
+    },
+    "248": {
+      "name": "LegCouponPaymentDate",
+      "type": "LocalMktDate"
+    },
+    "249": {
+      "name": "LegIssueDate",
+      "type": "LocalMktDate"
+    },
+    "250": {
+      "name": "LegRepoCollateralSecurityType",
+      "type": "String"
+    },
+    "251": {
+      "name": "LegRepurchaseTerm",
+      "type": "int"
+    },
+    "252": {
+      "name": "LegRepurchaseRate",
+      "type": "Percentage"
+    },
+    "253": {
+      "name": "LegFactor",
+      "type": "float"
+    },
+    "254": {
+      "name": "LegRedemptionDate",
+      "type": "LocalMktDate"
+    },
+    "255": {
+      "name": "CreditRating",
+      "type": "String"
+    },
+    "256": {
+      "name": "UnderlyingCreditRating",
+      "type": "String"
+    },
+    "257": {
+      "name": "LegCreditRating",
+      "type": "String"
+    },
+    "258": {
+      "name": "TradedFlatSwitch",
+      "type": "Boolean"
+    },
+    "259": {
+      "name": "BasisFeatureDate",
+      "type": "LocalMktDate"
+    },
+    "260": {
+      "name": "BasisFeaturePrice",
+      "type": "Price"
+    },
+    "262": {
+      "name": "MDReqID",
+      "type": "String"
+    },
+    "263": {
+      "name": "SubscriptionRequestType",
+      "type": "char",
+      "values": {
+        "0": "Snapshot",
+        "1": "Snapshot + Updates",
+        "2": "Disable previous Snapshot"
+      }
+    },
+    "264": {
+      "name": "MarketDepth",
+      "type": "int"
+    },
+    "265": {
+      "name": "MDUpdateType",
+      "type": "int"
+    },
+    "266": {
+      "name": "AggregatedBook",
+      "type": "Boolean"
+    },
+    "267": {
+      "name": "NoMDEntryTypes",
+      "type": "NumInGroup"
+    },
+    "268": {
+      "name": "NoMDEntries",
+      "type": "NumInGroup"
+    },
+    "269": {
+      "name": "MDEntryType",
+      "type": "char",
+      "values": {
+        "0": "Bid",
+        "1": "Offer",
+        "2": "Trade",
+        "3": "Index Value",
+        "4": "Opening Price",
+        "5": "Closing Price",
+        "6": "Settlement Price",
+        "7": "Trading Session High Price",
+        "8": "Trading Session Low Price",
+        "9": "Trading Session VWAP Price"
+      }
+    },
+    "270": {
+      "name": "MDEntryPx",
+      "type": "Price"
+    },
+    "271": {
+      "name": "MDEntrySize",
+      "type": "Qty"
+    },
+    "272": {
+      "name": "MDEntryDate",
+      "type": "UTCDateOnly"
+    },
+    "273": {
+      "name": "MDEntryTime",
+      "type": "UTCTimeOnly"
+    },
+    "274": {
+      "name": "TickDirection",
+      "type": "char",
+      "values": {
+        "0": "Plus Tick",
+        "1": "Zero-Plus Tick",
+        "2": "Minus Tick",
+        "3": "Zero-Minus Tick"
+      }
+    },
+    "275": {
+      "name": "MDMkt",
+      "type": "Exchange"
+    },
+    "276": {
+      "name": "QuoteCondition",
+      "type": "MultipleValueString"
+    },
+    "277": {
+      "name": "TradeCondition",
+      "type": "MultipleValueString"
+    },
+    "278": {
+      "name": "MDEntryID",
+      "type": "String"
+    },
+    "279": {
+      "name": "MDUpdateAction",
+      "type": "char",
+      "values": {
+        "0": "New",
+        "1": "Change",
+        "2": "Delete"
+      }
+    },
+    "280": {
+      "name": "MDEntryRefID",
+      "type": "String"
+    },
+    "281": {
+      "name": "MDReqRejReason",
+      "type": "char"
+    },
+    "282": {
+      "name": "MDEntryOriginator",
+      "type": "String"
+    },
+    "283": {
+      "name": "LocationID",
+      "type": "String"
+    },
+    "284": {
+      "name": "DeskID",
+      "type": "String"
+    },
+    "285": {
+      "name": "DeleteReason",
+      "type": "char"
+    },
+    "286": {
+      "name": "OpenCloseSettlFlag",
+      "type": "MultipleValueString"
+    },
+    "287": {
+      "name": "SellerDays",
+      "type": "int"
+    },
+    "288": {
+      "name": "MDEntryBuyer",
+      "type": "String"
+    },
+    "289": {
+      "name": "MDEntrySeller",
+      "type": "String"
+    },
+    "290": {
+      "name": "MDEntryPositionNo",
+      "type": "int"
+    },
+    "291": {
+      "name": "FinancialStatus",
+      "type": "MultipleValueString"
+    },
+    "292": {
+      "name": "CorporateAction",
+      "type": "MultipleValueString"
+    },
+    "293": {
+      "name": "DefBidSize",
+      "type": "Qty"
+    },
+    "294": {
+      "name": "DefOfferSize",
+      "type": "Qty"
+    },
+    "295": {
+      "name": "NoQuoteEntries",
+      "type": "NumInGroup"
+    },
+    "296": {
+      "name": "NoQuoteSets",
+      "type": "NumInGroup"
+    },
+    "297": {
+      "name": "QuoteStatus",
+      "type": "int"
+    },
+    "298": {
+      "name": "QuoteCancelType",
+      "type": "int"
+    },
+    "299": {
+      "name": "QuoteEntryID",
+      "type": "String"
+    },
+    "300": {
+      "name": "QuoteRejectReason",
+      "type": "int"
+    },
+    "301": {
+      "name": "QuoteResponseLevel",
+      "type": "int"
+    },
+    "302": {
+      "name": "QuoteSetID",
+      "type": "String"
+    },
+    "303": {
+      "name": "QuoteRequestType",
+      "type": "int"
+    },
+    "304": {
+      "name": "TotNoQuoteEntries",
+      "type": "int"
+    },
+    "305": {
+      "name": "UnderlyingSecurityIDSource",
+      "type": "String"
+    },
+    "306": {
+      "name": "UnderlyingIssuer",
+      "type": "String"
+    },
+    "307": {
+      "name": "UnderlyingSecurityDesc",
+      "type": "String"
+    },
+    "308": {
+      "name": "UnderlyingSecurityExchange",
+      "type": "Exchange"
+    },
+    "309": {
+      "name": "UnderlyingSecurityID",
+      "type": "String"
+    },
+    "310": {
+      "name": "UnderlyingSecurityType",
+      "type": "String"
+    },
+    "311": {
+      "name": "UnderlyingSymbol",
+      "type": "String"
+    },
+    "312": {
+      "name": "UnderlyingSymbolSfx",
+      "type": "String"
+    },
+    "313": {
+      "name": "UnderlyingMaturityMonthYear",
+      "type": "MonthYear"
+    },
+    "315": {
+      "name": "UnderlyingPutOrCall",
+      "type": "int"
+    },
+    "316": {
+      "name": "UnderlyingStrikePrice",
+      "type": "Price"
+    },
+    "317": {
+      "name": "UnderlyingOptAttribute",
+      "type": "char"
+    },
+    "318": {
+      "name": "UnderlyingCurrency",
+      "type": "Currency"
+    },
+    "320": {
+      "name": "SecurityReqID",
+      "type": "String"
+    },
+    "321": {
+      "name": "SecurityRequestType",
+      "type": "int"
+    },
+    "322": {
+      "name": "SecurityResponseID",
+      "type": "String"
+    },
+    "323": {
+      "name": "SecurityResponseType",
+      "type": "int"
+    },
+    "324": {
+      "name": "SecurityStatusReqID",
+      "type": "String"
+    },
+    "325": {
+      "name": "UnsolicitedIndicator",
+      "type": "Boolean"
+    },
+    "326": {
+      "name": "SecurityTradingStatus",
+      "type": "int"
+    },
+    "327": {
+      "name": "HaltReason",
+      "type": "char"
+    },
+    "328": {
+      "name": "InViewOfCommon",
+      "type": "Boolean"
+    },
+    "329": {
+      "name": "DueToRelated",
+      "type": "Boolean"
+    },
+    "330": {
+      "name": "BuyVolume",
+      "type": "Qty"
+    },
+    "331": {
+      "name": "SellVolume",
+      "type": "Qty"
+    },
+    "332": {
+      "name": "HighPx",
+      "type": "Price"
+    },
+    "333": {
+      "name": "LowPx",
+      "type": "Price"
+    },
+    "334": {
+      "name": "Adjustment",
+      "type": "int"
+    },
+    "335": {
+      "name": "TradSesReqID",
+      "type": "String"
+    },
+    "336": {
+      "name": "TradingSessionID",
+      "type": "String"
+    },
+    "337": {
+      "name": "ContraTrader",
+      "type": "String"
+    },
+    "338": {
+      "name": "TradSesMethod",
+      "type": "int"
+    },
+    "339": {
+      "name": "TradSesMode",
+      "type": "int"
+    },
+    "340": {
+      "name": "TradSesStatus",
+      "type": "int"
+    },
+    "341": {
+      "name": "TradSesStartTime",
+      "type": "UTCTimestamp"
+    },
+    "342": {
+      "name": "TradSesOpenTime",
+      "type": "UTCTimestamp"
+    },
+    "343": {
+      "name": "TradSesPreCloseTime",
+      "type": "UTCTimestamp"
+    },
+    "344": {
+      "name": "TradSesCloseTime",
+      "type": "UTCTimestamp"
+    },
+    "345": {
+      "name": "TradSesEndTime",
+      "type": "UTCTimestamp"
+    },
+    "346": {
+      "name": "NumberOfOrders",
+      "type": "int"
+    },
+    "347": {
+      "name": "MessageEncoding",
+      "type": "String"
+    },
+    "348": {
+      "name": "EncodedIssuerLen",
+      "type": "Length"
+    },
+    "349": {
+      "name": "EncodedIssuer",
+      "type": "data"
+    },
+    "350": {
+      "name": "EncodedSecurityDescLen",
+      "type": "Length"
+    },
+    "351": {
+      "name": "EncodedSecurityDesc",
+      "type": "data"
+    },
+    "352": {
+      "name": "EncodedListExecInstLen",
+      "type": "Length"
+    },
+    "353": {
+      "name": "EncodedListExecInst",
+      "type": "data"
+    },
+    "354": {
+      "name": "EncodedTextLen",
+      "type": "Length"
+    },
+    "355": {
+      "name": "EncodedText",
+      "type": "data"
+    },
+    "356": {
+      "name": "EncodedSubjectLen",
+      "type": "Length"
+    },
+    "357": {
+      "name": "EncodedSubject",
+      "type": "data"
+    },
+    "358": {
+      "name": "EncodedHeadlineLen",
+      "type": "Length"
+    },
+    "359": {
+      "name": "EncodedHeadline",
+      "type": "data"
+    },
+    "360": {
+      "name": "EncodedAllocTextLen",
+      "type": "Length"
+    },
+    "361": {
+      "name": "EncodedAllocText",
+      "type": "data"
+    },
+    "362": {
+      "name": "EncodedUnderlyingIssuerLen",
+      "type": "Length"
+    },
+    "363": {
+      "name": "EncodedUnderlyingIssuer",
+      "type": "data"
+    },
+    "364": {
+      "name": "EncodedUnderlyingSecurityDescLen",
+      "type": "Length"
+    },
+    "365": {
+      "name": "EncodedUnderlyingSecurityDesc",
+      "type": "data"
+    },
+    "366": {
+      "name": "AllocPrice",
+      "type": "Price"
+    },
+    "367": {
+      "name": "QuoteSetValidUntilTime",
+      "type": "UTCTimestamp"
+    },
+    "368": {
+      "name": "QuoteEntryRejectReason",
+      "type": "int"
+    },
+    "369": {
+      "name": "LastMsgSeqNumProcessed",
+      "type": "SeqNum"
+    },
+    "371": {
+      "name": "RefTagID",
+      "type": "int"
+    },
+    "372": {
+      "name": "RefMsgType",
+      "type": "String"
+    },
+    "373": {
+      "name": "SessionRejectReason",
+      "type": "int"
+    },
+    "374": {
+      "name": "BidRequestTransType",
+      "type": "char"
+    },
+    "375": {
+      "name": "ContraBroker",
+      "type": "String"
+    },
+    "376": {
+      "name": "ComplianceID",
+      "type": "String"
+    },
+    "377": {
+      "name": "SolicitedFlag",
+      "type": "Boolean"
+    },
+    "378": {
+      "name": "ExecRestatementReason",
+      "type": "int"
+    },
+    "379": {
+      "name": "BusinessRejectRefID",
+      "type": "String"
+    },
+    "380": {
+      "name": "BusinessRejectReason",
+      "type": "int"
+    },
+    "381": {
+      "name": "GrossTradeAmt",
+      "type": "Amt"
+    },
+    "382": {
+      "name": "NoContraBrokers",
+      "type": "NumInGroup"
+    },
+    "383": {
+      "name": "MaxMessageSize",
+      "type": "Length"
+    },
+    "384": {
+      "name": "NoMsgTypes",
+      "type": "NumInGroup"
+    },
+    "385": {
+      "name": "MsgDirection",
+      "type": "char"
+    },
+    "386": {
+      "name": "NoTradingSessions",
+      "type": "NumInGroup"
+    },
+    "387": {
+      "name": "TotalVolumeTraded",
+      "type": "Qty"
+    },
+    "388": {
+      "name": "DiscretionInst",
+      "type": "char"
+    },
+    "389": {
+      "name": "DiscretionOffsetValue",
+      "type": "float"
+    },
+    "390": {
+      "name": "BidID",
+      "type": "String"
+    },
+    "391": {
+      "name": "ClientBidID",
+      "type": "String"
+    },
+    "392": {
+      "name": "ListName",
+      "type": "String"
+    },
+    "393": {
+      "name": "TotNoRelatedSym",
+      "type": "int"
+    },
+    "394": {
+      "name": "BidType",
+      "type": "int"
+    },
+    "395": {
+      "name": "NumTickets",
+      "type": "int"
+    },
+    "396": {
+      "name": "SideValue1",
+      "type": "Amt"
+    },
+    "397": {
+      "name": "SideValue2",
+      "type": "Amt"
+    },
+    "398": {
+      "name": "NoBidDescriptors",
+      "type": "NumInGroup"
+    },
+    "399": {
+      "name": "BidDescriptorType",
+      "type": "int"
+    },
+    "400": {
+      "name": "BidDescriptor",
+      "type": "String"
+    },
+    "401": {
+      "name": "SideValueInd",
+      "type": "int"
+    },
+    "402": {
+      "name": "LiquidityPctLow",
+      "type": "Percentage"
+    },
+    "403": {
+      "name": "LiquidityPctHigh",
+      "type": "Percentage"
+    },
+    "404": {
+      "name": "LiquidityValue",
+      "type": "Amt"
+    },
+    "405": {
+      "name": "EFPTrackingError",
+      "type": "Percentage"
+    },
+    "406": {
+      "name": "FairValue",
+      "type": "Amt"
+    },
+    "407": {
+      "name": "OutsideIndexPct",
+      "type": "Percentage"
+    },
+    "408": {
+      "name": "ValueOfFutures",
+      "type": "Amt"
+    },
+    "409": {
+      "name": "LiquidityIndType",
+      "type": "int"
+    },
+    "410": {
+      "name": "WtAverageLiquidity",
+      "type": "Percentage"
+    },
+    "411": {
+      "name": "ExchangeForPhysical",
+      "type": "Boolean"
+    },
+    "412": {
+      "name": "OutMainCntryUIndex",
+      "type": "Amt"
+    },
+    "413": {
+      "name": "CrossPercent",
+      "type": "Percentage"
+    },
+    "414": {
+      "name": "ProgRptReqs",
+      "type": "int"
+    },
+    "415": {
+      "name": "ProgPeriodInterval",
+      "type": "int"
+    },
+    "416": {
+      "name": "IncTaxInd",
+      "type": "int"
+    },
+    "417": {
+      "name": "NumBidders",
+      "type": "int"
+    },
+    "418": {
+      "name": "BidTradeType",
+      "type": "char"
+    },
+    "419": {
+      "name": "BasisPxType",
+      "type": "char"
+    },
+    "420": {
+      "name": "NoBidComponents",
+      "type": "NumInGroup"
+    },
+    "421": {
+      "name": "Country",
+      "type": "Country"
+    },
+    "422": {
+      "name": "TotNoStrikes",
+      "type": "int"
+    },
+    "423": {
+      "name": "PriceType",
+      "type": "int"
+    },
+    "424": {
+      "name": "DayOrderQty",
+      "type": "Qty"
+    },
+    "425": {
+      "name": "DayCumQty",
+      "type": "Qty"
+    },
+    "426": {
+      "name": "DayAvgPx",
+      "type": "Price"
+    },
+    "427": {
+      "name": "GTBookingInst",
+      "type": "int"
+    },
+    "428": {
+      "name": "NoStrikes",
+      "type": "NumInGroup"
+    },
+    "429": {
+      "name": "ListStatusType",
+      "type": "int"
+    },
+    "430": {
+      "name": "NetGrossInd",
+      "type": "int"
+    },
+    "431": {
+      "name": "ListOrderStatus",
+      "type": "int"
+    },
+    "432": {
+      "name": "ExpireDate",
+      "type": "LocalMktDate"
+    },
+    "433": {
+      "name": "ListExecInstType",
+      "type": "char"
+    },
+    "434": {
+      "name": "CxlRejResponseTo",
+      "type": "char"
+    },
+    "435": {
+      "name": "UnderlyingCouponRate",
+      "type": "Percentage"
+    },
+    "436": {
+      "name": "UnderlyingContractMultiplier",
+      "type": "float"
+    },
+    "437": {
+      "name": "ContraTradeQty",
+      "type": "Qty"
+    },
+    "438": {
+      "name": "ContraTradeTime",
+      "type": "UTCTimestamp"
+    },
+    "441": {
+      "name": "LiquidityNumSecurities",
+      "type": "int"
+    },
+    "442": {
+      "name": "MultiLegReportingType",
+      "type": "char"
+    },
+    "443": {
+      "name": "StrikeTime",
+      "type": "UTCTimestamp"
+    },
+    "444": {
+      "name": "ListStatusText",
+      "type": "String"
+    },
+    "445": {
+      "name": "EncodedListStatusTextLen",
+      "type": "Length"
+    },
+    "446": {
+      "name": "EncodedListStatusText",
+      "type": "data"
+    },
+    "447": {
+      "name": "PartyIDSource",
+      "type": "char"
+    },
+    "448": {
+      "name": "PartyID",
+      "type": "String"
+    },
+    "451": {
+      "name": "NetChgPrevDay",
+      "type": "PriceOffset"
+    },
+    "452": {
+      "name": "PartyRole",
+      "type": "int"
+    },
+    "453": {
+      "name": "NoPartyIDs",
+      "type": "NumInGroup"
+    },
+    "454": {
+      "name": "NoSecurityAltID",
+      "type": "NumInGroup"
+    },
+    "455": {
+      "name": "SecurityAltID",
+      "type": "String"
+    },
+    "456": {
+      "name": "SecurityAltIDSource",
+      "type": "String"
+    },
+    "457": {
+      "name": "NoUnderlyingSecurityAltID",
+      "type": "NumInGroup"
+    },
+    "458": {
+      "name": "UnderlyingSecurityAltID",
+      "type": "String"
+    },
+    "459": {
+      "name": "UnderlyingSecurityAltIDSource",
+      "type": "String"
+    },
+    "460": {
+      "name": "Product",
+      "type": "int"
+    },
+    "461": {
+      "name": "CFICode",
+      "type": "String"
+    },
+    "462": {
+      "name": "UnderlyingProduct",
+      "type": "int"
+    },
+    "463": {
+      "name": "UnderlyingCFICode",
+      "type": "String"
+    },
+    "464": {
+      "name": "TestMessageIndicator",
+      "type": "Boolean"
+    },
+    "466": {
+      "name": "BookingRefID",
+      "type": "String"
+    },
+    "467": {
+      "name": "IndividualAllocID",
+      "type": "String"
+    },
+    "468": {
+      "name": "RoundingDirection",
+      "type": "char"
+    },
+    "469": {
+      "name": "RoundingModulus",
+      "type": "float"
+    },
+    "470": {
+      "name": "CountryOfIssue",
+      "type": "Country"
+    },
+    "471": {
+      "name": "StateOrProvinceOfIssue",
+      "type": "String"
+    },
+    "472": {
+      "name": "LocaleOfIssue",
+      "type": "String"
+    },
+    "473": {
+      "name": "NoRegistDtls",
+      "type": "NumInGroup"
+    },
+    "474": {
+      "name": "MailingDtls",
+      "type": "String"
+    },
+    "475": {
+      "name": "InvestorCountryOfResidence",
+      "type": "Country"
+    },
+    "476": {
+      "name": "PaymentRef",
+      "type": "String"
+    },
+    "477": {
+      "name": "DistribPaymentMethod",
+      "type": "int"
+    },
+    "478": {
+      "name": "CashDistribCurr",
+      "type": "Currency"
+    },
+    "479": {
+      "name": "CommCurrency",
+      "type": "Currency"
+    },
+    "480": {
+      "name": "CancellationRights",
+      "type": "char"
+    },
+    "481": {
+      "name": "MoneyLaunderingStatus",
+      "type": "char"
+    },
+    "482": {
+      "name": "MailingInst",
+      "type": "String"
+    },
+    "483": {
+      "name": "TransBkdTime",
+      "type": "UTCTimestamp"
+    },
+    "484": {
+      "name": "ExecPriceType",
+      "type": "char"
+    },
+    "485": {
+      "name": "ExecPriceAdjustment",
+      "type": "float"
+    },
+    "486": {
+      "name": "DateOfBirth",
+      "type": "LocalMktDate"
+    },
+    "487": {
+      "name": "TradeReportTransType",
+      "type": "int"
+    },
+    "488": {
+      "name": "CardHolderName",
+      "type": "String"
+    },
+    "489": {
+      "name": "CardNumber",
+      "type": "String"
+    },
+    "490": {
+      "name": "CardExpDate",
+      "type": "LocalMktDate"
+    },
+    "491": {
+      "name": "CardIssNum",
+      "type": "String"
+    },
+    "492": {
+      "name": "PaymentMethod",
+      "type": "int"
+    },
+    "493": {
+      "name": "RegistAcctType",
+      "type": "String"
+    },
+    "494": {
+      "name": "Designation",
+      "type": "String"
+    },
+    "495": {
+      "name": "TaxAdvantageType",
+      "type": "int"
+    },
+    "496": {
+      "name": "RegistRejReasonText",
+      "type": "String"
+    },
+    "497": {
+      "name": "FundRenewWaiv",
+      "type": "char"
+    },
+    "498": {
+      "name": "CashDistribAgentName",
+      "type": "String"
+    },
+    "499": {
+      "name": "CashDistribAgentCode",
+      "type": "String"
+    },
+    "500": {
+      "name": "CashDistribAgentAcctNumber",
+      "type": "String"
+    },
+    "501": {
+      "name": "CashDistribPayRef",
+      "type": "String"
+    },
+    "502": {
+      "name": "CashDistribAgentAcctName",
+      "type": "String"
+    },
+    "503": {
+      "name": "CardStartDate",
+      "type": "LocalMktDate"
+    },
+    "504": {
+      "name": "PaymentDate",
+      "type": "LocalMktDate"
+    },
+    "505": {
+      "name": "PaymentRemitterID",
+      "type": "String"
+    },
+    "506": {
+      "name": "RegistStatus",
+      "type": "char"
+    },
+    "507": {
+      "name": "RegistRejReasonCode",
+      "type": "int"
+    },
+    "508": {
+      "name": "RegistRefID",
+      "type": "String"
+    },
+    "509": {
+      "name": "RegistDtls",
+      "type": "String"
+    },
+    "510": {
+      "name": "NoDistribInsts",
+      "type": "NumInGroup"
+    },
+    "511": {
+      "name": "RegistEmail",
+      "type": "String"
+    },
+    "512": {
+      "name": "DistribPercentage",
+      "type": "Percentage"
+    },
+    "513": {
+      "name": "RegistID",
+      "type": "String"
+    },
+    "514": {
+      "name": "RegistTransType",
+      "type": "char"
+    },
+    "515": {
+      "name": "ExecValuationPoint",
+      "type": "UTCTimestamp"
+    },
+    "516": {
+      "name": "OrderPercent",
+      "type": "Percentage"
+    },
+    "517": {
+      "name": "OwnershipType",
+      "type": "char"
+    },
+    "518": {
+      "name": "NoContAmts",
+      "type": "NumInGroup"
+    },
+    "519": {
+      "name": "ContAmtType",
+      "type": "int"
+    },
+    "520": {
+      "name": "ContAmtValue",
+      "type": "float"
+    },
+    "521": {
+      "name": "ContAmtCurr",
+      "type": "Currency"
+    },
+    "522": {
+      "name": "OwnerType",
+      "type": "int"
+    },
+    "523": {
+      "name": "PartySubID",
+      "type": "String"
+    },
+    "524": {
+      "name": "NestedPartyID",
+      "type": "String"
+    },
+    "525": {
+      "name": "NestedPartyIDSource",
+      "type": "char"
+    },
+    "526": {
+      "name": "SecondaryClOrdID",
+      "type": "String"
+    },
+    "527": {
+      "name": "SecondaryExecID",
+      "type": "String"
+    },
+    "528": {
+      "name": "OrderCapacity",
+      "type": "char"
+    },
+    "529": {
+      "name": "OrderRestrictions",
+      "type": "MultipleValueString"
+    },
+    "530": {
+      "name": "MassCancelRequestType",
+      "type": "char"
+    },
+    "531": {
+      "name": "MassCancelResponse",
+      "type": "char"
+    },
+    "532": {
+      "name": "MassCancelRejectReason",
+      "type": "char"
+    },
+    "533": {
+      "name": "TotalAffectedOrders",
+      "type": "int"
+    },
+    "534": {
+      "name": "NoAffectedOrders",
+      "type": "NumInGroup"
+    },
+    "535": {
+      "name": "AffectedOrderID",
+      "type": "String"
+    },
+    "536": {
+      "name": "AffectedSecondaryOrderID",
+      "type": "String"
+    },
+    "537": {
+      "name": "QuoteType",
+      "type": "int"
+    },
+    "538": {
+      "name": "NestedPartyRole",
+      "type": "int"
+    },
+    "539": {
+      "name": "NoNestedPartyIDs",
+      "type": "NumInGroup"
+    },
+    "540": {
+      "name": "TotalAccruedInterestAmt",
+      "type": "Amt"
+    },
+    "541": {
+      "name": "MaturityDate",
+      "type": "LocalMktDate"
+    },
+    "542": {
+      "name": "UnderlyingMaturityDate",
+      "type": "LocalMktDate"
+    },
+    "543": {
+      "name": "InstrRegistry",
+      "type": "String"
+    },
+    "544": {
+      "name": "CashMargin",
+      "type": "char"
+    },
+    "545": {
+      "name": "NestedPartySubID",
+      "type": "String"
+    },
+    "546": {
+      "name": "Scope",
+      "type": "MultipleValueString"
+    },
+    "547": {
+      "name": "MDImplicitDelete",
+      "type": "Boolean"
+    },
+    "548": {
+      "name": "CrossID",
+      "type": "String"
+    },
+    "549": {
+      "name": "CrossType",
+      "type": "int"
+    },
+    "550": {
+      "name": "CrossPrioritization",
+      "type": "int"
+    },
+    "551": {
+      "name": "OrigCrossID",
+      "type": "String"
+    },
+    "552": {
+      "name": "NoSides",
+      "type": "NumInGroup"
+    },
+    "553": {
+      "name": "Username",
+      "type": "String"
+    },
+    "554": {
+      "name": "Password",
+      "type": "String"
+    },
+    "555": {
+      "name": "NoLegs",
+      "type": "NumInGroup"
+    },
+    "556": {
+      "name": "LegCurrency",
+      "type": "Currency"
+    },
+    "557": {
+      "name": "TotNoSecurityTypes",
+      "type": "int"
+    },
+    "558": {
+      "name": "NoSecurityTypes",
+      "type": "NumInGroup"
+    },
+    "559": {
+      "name": "SecurityListRequestType",
+      "type": "int"
+    },
+    "560": {
+      "name": "SecurityRequestResult",
+      "type": "int"
+    },
+    "561": {
+      "name": "RoundLot",
+      "type": "Qty"
+    },
+    "562": {
+      "name": "MinTradeVol",
+      "type": "Qty"
+    },
+    "563": {
+      "name": "MultiLegRptTypeReq",
+      "type": "int"
+    },
+    "564": {
+      "name": "LegPositionEffect",
+      "type": "char"
+    },
+    "565": {
+      "name": "LegCoveredOrUncovered",
+      "type": "int"
+    },
+    "566": {
+      "name": "LegPrice",
+      "type": "Price"
+    },
+    "567": {
+      "name": "TradSesStatusRejReason",
+      "type": "int"
+    },
+    "568": {
+      "name": "TradeRequestID",
+      "type": "String"
+    },
+    "569": {
+      "name": "TradeRequestType",
+      "type": "int"
+    },
+    "570": {
+      "name": "PreviouslyReported",
+      "type": "Boolean"
+    },
+    "571": {
+      "name": "TradeReportID",
+      "type": "String"
+    },
+    "572": {
+      "name": "TradeReportRefID",
+      "type": "String"
+    },
+    "573": {
+      "name": "MatchStatus",
+      "type": "char"
+    },
+    "574": {
+      "name": "MatchType",
+      "type": "String"
+    },
+    "575": {
+      "name": "OddLot",
+      "type": "Boolean"
+    },
+    "576": {
+      "name": "NoClearingInstructions",
+      "type": "NumInGroup"
+    },
+    "577": {
+      "name": "ClearingInstruction",
+      "type": "int"
+    },
+    "578": {
+      "name": "TradeInputSource",
+      "type": "String"
+    },
+    "579": {
+      "name": "TradeInputDevice",
+      "type": "String"
+    },
+    "580": {
+      "name": "NoDates",
+      "type": "NumInGroup"
+    },
+    "581": {
+      "name": "AccountType",
+      "type": "int"
+    },
+    "582": {
+      "name": "CustOrderCapacity",
+      "type": "int"
+    },
+    "583": {
+      "name": "ClOrdLinkID",
+      "type": "String"
+    },
+    "584": {
+      "name": "MassStatusReqID",
+      "type": "String"
+    },
+    "585": {
+      "name": "MassStatusReqType",
+      "type": "int"
+    },
+    "586": {
+      "name": "OrigOrdModTime",
+      "type": "UTCTimestamp"
+    },
+    "587": {
+      "name": "LegSettlType",
+      "type": "char"
+    },
+    "588": {
+      "name": "LegSettlDate",
+      "type": "LocalMktDate"
+    },
+    "589": {
+      "name": "DayBookingInst",
+      "type": "char"
+    },
+    "590": {
+      "name": "BookingUnit",
+      "type": "char"
+    },
+    "591": {
+      "name": "PreallocMethod",
+      "type": "char"
+    },
+    "592": {
+      "name": "UnderlyingCountryOfIssue",
+      "type": "Country"
+    },
+    "593": {
+      "name": "UnderlyingStateOrProvinceOfIssue",
+      "type": "String"
+    },
+    "594": {
+      "name": "UnderlyingLocaleOfIssue",
+      "type": "String"
+    },
+    "595": {
+      "name": "UnderlyingInstrRegistry",
+      "type": "String"
+    },
+    "596": {
+      "name": "LegCountryOfIssue",
+      "type": "Country"
+    },
+    "597": {
+      "name": "LegStateOrProvinceOfIssue",
+      "type": "String"
+    },
+    "598": {
+      "name": "LegLocaleOfIssue",
+      "type": "String"
+    },
+    "599": {
+      "name": "LegInstrRegistry",
+      "type": "String"
+    },
+    "600": {
+      "name": "LegSymbol",
+      "type": "String"
+    },
+    "601": {
+      "name": "LegSymbolSfx",
+      "type": "String"
+    },
+    "602": {
+      "name": "LegSecurityID",
+      "type": "String"
+    },
+    "603": {
+      "name": "LegSecurityIDSource",
+      "type": "String"
+    },
+    "604": {
+      "name": "NoLegSecurityAltID",
+      "type": "NumInGroup"
+    },
+    "605": {
+      "name": "LegSecurityAltID",
+      "type": "String"
+    },
+    "606": {
+      "name": "LegSecurityAltIDSource",
+      "type": "String"
+    },
+    "607": {
+      "name": "LegProduct",
+      "type": "int"
+    },
+    "608": {
+      "name": "LegCFICode",
+      "type": "String"
+    },
+    "609": {
+      "name": "LegSecurityType",
+      "type": "String"
+    },
+    "610": {
+      "name": "LegMaturityMonthYear",
+      "type": "MonthYear"
+    },
+    "611": {
+      "name": "LegMaturityDate",
+      "type": "LocalMktDate"
+    },
+    "612": {
+      "name": "LegStrikePrice",
+      "type": "Price"
+    },
+    "613": {
+      "name": "LegOptAttribute",
+      "type": "char"
+    },
+    "614": {
+      "name": "LegContractMultiplier",
+      "type": "float"
+    },
+    "615": {
+      "name": "LegCouponRate",
+      "type": "Percentage"
+    },
+    "616": {
+      "name": "LegSecurityExchange",
+      "type": "Exchange"
+    },
+    "617": {
+      "name": "LegIssuer",
+      "type": "String"
+    },
+    "618": {
+      "name": "EncodedLegIssuerLen",
+      "type": "Length"
+    },
+    "619": {
+      "name": "EncodedLegIssuer",
+      "type": "data"
+    },
+    "620": {
+      "name": "LegSecurityDesc",
+      "type": "String"
+    },
+    "621": {
+      "name": "EncodedLegSecurityDescLen",
+      "type": "Length"
+    },
+    "622": {
+      "name": "EncodedLegSecurityDesc",
+      "type": "data"
+    },
+    "623": {
+      "name": "LegRatioQty",
+      "type": "float"
+    },
+    "624": {
+      "name": "LegSide",
+      "type": "char"
+    },
+    "625": {
+      "name": "TradingSessionSubID",
+      "type": "String"
+    },
+    "626": {
+      "name": "AllocType",
+      "type": "int"
+    },
+    "627": {
+      "name": "NoHops",
+      "type": "NumInGroup"
+    },
+    "628": {
+      "name": "HopCompID",
+      "type": "String"
+    },
+    "629": {
+      "name": "HopSendingTime",
+      "type": "UTCTimestamp"
+    },
+    "630": {
+      "name": "HopRefID",
+      "type": "SeqNum"
+    },
+    "631": {
+      "name": "MidPx",
+      "type": "Price"
+    },
+    "632": {
+      "name": "BidYield",
+      "type": "Percentage"
+    },
+    "633": {
+      "name": "MidYield",
+      "type": "Percentage"
+    },
+    "634": {
+      "name": "OfferYield",
+      "type": "Percentage"
+    },
+    "635": {
+      "name": "ClearingFeeIndicator",
+      "type": "String"
+    },
+    "636": {
+      "name": "WorkingIndicator",
+      "type": "Boolean"
+    },
+    "637": {
+      "name": "LegLastPx",
+      "type": "Price"
+    },
+    "638": {
+      "name": "PriorityIndicator",
+      "type": "int"
+    },
+    "639": {
+      "name": "PriceImprovement",
+      "type": "PriceOffset"
+    },
+    "640": {
+      "name": "Price2",
+      "type": "Price"
+    },
+    "641": {
+      "name": "LastForwardPoints2",
+      "type": "PriceOffset"
+    },
+    "642": {
+      "name": "BidForwardPoints2",
+      "type": "PriceOffset"
+    },
+    "643": {
+      "name": "OfferForwardPoints2",
+      "type": "PriceOffset"
+    },
+    "644": {
+      "name": "RFQReqID",
+      "type": "String"
+    },
+    "645": {
+      "name": "MktBidPx",
+      "type": "Price"
+    },
+    "646": {
+      "name": "MktOfferPx",
+      "type": "Price"
+    },
+    "647": {
+      "name": "MinBidSize",
+      "type": "Qty"
+    },
+    "648": {
+      "name": "MinOfferSize",
+      "type": "Qty"
+    },
+    "649": {
+      "name": "QuoteStatusReqID",
+      "type": "String"
+    },
+    "650": {
+      "name": "LegalConfirm",
+      "type": "Boolean"
+    },
+    "651": {
+      "name": "UnderlyingLastPx",
+      "type": "Price"
+    },
+    "652": {
+      "name": "UnderlyingLastQty",
+      "type": "Qty"
+    },
+    "654": {
+      "name": "LegRefID",
+      "type": "String"
+    },
+    "655": {
+      "name": "ContraLegRefID",
+      "type": "String"
+    },
+    "656": {
+      "name": "SettlCurrBidFxRate",
+      "type": "float"
+    },
+    "657": {
+      "name": "SettlCurrOfferFxRate",
+      "type": "float"
+    },
+    "658": {
+      "name": "QuoteRequestRejectReason",
+      "type": "int"
+    },
+    "659": {
+      "name": "SideComplianceID",
+      "type": "String"
+    },
+    "660": {
+      "name": "AcctIDSource",
+      "type": "int"
+    },
+    "661": {
+      "name": "AllocAcctIDSource",
+      "type": "int"
+    },
+    "662": {
+      "name": "BenchmarkPrice",
+      "type": "Price"
+    },
+    "663": {
+      "name": "BenchmarkPriceType",
+      "type": "int"
+    },
+    "664": {
+      "name": "ConfirmID",
+      "type": "String"
+    },
+    "665": {
+      "name": "ConfirmStatus",
+      "type": "int"
+    },
+    "666": {
+      "name": "ConfirmTransType",
+      "type": "int"
+    },
+    "667": {
+      "name": "ContractSettlMonth",
+      "type": "MonthYear"
+    },
+    "668": {
+      "name": "DeliveryForm",
+      "type": "int"
+    },
+    "669": {
+      "name": "LastParPx",
+      "type": "Price"
+    },
+    "670": {
+      "name": "NoLegAllocs",
+      "type": "NumInGroup"
+    },
+    "671": {
+      "name": "LegAllocAccount",
+      "type": "String"
+    },
+    "672": {
+      "name": "LegIndividualAllocID",
+      "type": "String"
+    },
+    "673": {
+      "name": "LegAllocQty",
+      "type": "Qty"
+    },
+    "674": {
+      "name": "LegAllocAcctIDSource",
+      "type": "String"
+    },
+    "675": {
+      "name": "LegSettlCurrency",
+      "type": "Currency"
+    },
+    "676": {
+      "name": "LegBenchmarkCurveCurrency",
+      "type": "Currency"
+    },
+    "677": {
+      "name": "LegBenchmarkCurveName",
+      "type": "String"
+    },
+    "678": {
+      "name": "LegBenchmarkCurvePoint",
+      "type": "String"
+    },
+    "679": {
+      "name": "LegBenchmarkPrice",
+      "type": "Price"
+    },
+    "680": {
+      "name": "LegBenchmarkPriceType",
+      "type": "int"
+    },
+    "681": {
+      "name": "LegBidPx",
+      "type": "Price"
+    },
+    "682": {
+      "name": "LegIOIQty",
+      "type": "String"
+    },
+    "683": {
+      "name": "NoLegStipulations",
+      "type": "NumInGroup"
+    },
+    "684": {
+      "name": "LegOfferPx",
+      "type": "Price"
+    },
+    "686": {
+      "name": "LegPriceType",
+      "type": "int"
+    },
+    "687": {
+      "name": "LegQty",
+      "type": "Qty"
+    },
+    "688": {
+      "name": "LegStipulationType",
+      "type": "String"
+    },
+    "689": {
+      "name": "LegStipulationValue",
+      "type": "String"
+    },
+    "690": {
+      "name": "LegSwapType",
+      "type": "int"
+    },
+    "691": {
+      "name": "Pool",
+      "type": "String"
+    },
+    "692": {
+      "name": "QuotePriceType",
+      "type": "int"
+    },
+    "693": {
+      "name": "QuoteRespID",
+      "type": "String"
+    },
+    "694": {
+      "name": "QuoteRespType",
+      "type": "int"
+    },
+    "695": {
+      "name": "QuoteQualifier",
+      "type": "char"
+    },
+    "696": {
+      "name": "YieldRedemptionDate",
+      "type": "LocalMktDate"
+    },
+    "697": {
+      "name": "YieldRedemptionPrice",
+      "type": "Price"
+    },
+    "698": {
+      "name": "YieldRedemptionPriceType",
+      "type": "int"
+    },
+    "699": {
+      "name": "BenchmarkSecurityID",
+      "type": "String"
+    },
+    "700": {
+      "name": "ReversalIndicator",
+      "type": "Boolean"
+    },
+    "701": {
+      "name": "YieldCalcDate",
+      "type": "LocalMktDate"
+    },
+    "702": {
+      "name": "NoPositions",
+      "type": "NumInGroup"
+    },
+    "703": {
+      "name": "PosType",
+      "type": "String"
+    },
+    "704": {
+      "name": "LongQty",
+      "type": "Qty"
+    },
+    "705": {
+      "name": "ShortQty",
+      "type": "Qty"
+    },
+    "706": {
+      "name": "PosQtyStatus",
+      "type": "int"
+    },
+    "707": {
+      "name": "PosAmtType",
+      "type": "String"
+    },
+    "708": {
+      "name": "PosAmt",
+      "type": "Amt"
+    },
+    "709": {
+      "name": "PosTransType",
+      "type": "int"
+    },
+    "710": {
+      "name": "PosReqID",
+      "type": "String"
+    },
+    "711": {
+      "name": "NoUnderlyings",
+      "type": "NumInGroup"
+    },
+    "712": {
+      "name": "PosMaintAction",
+      "type": "int"
+    },
+    "713": {
+      "name": "OrigPosReqRefID",
+      "type": "String"
+    },
+    "714": {
+      "name": "PosMaintRptRefID",
+      "type": "String"
+    },
+    "715": {
+      "name": "ClearingBusinessDate",
+      "type": "LocalMktDate"
+    },
+    "716": {
+      "name": "SettlSessID",
+      "type": "String"
+    },
+    "717": {
+      "name": "SettlSessSubID",
+      "type": "String"
+    },
+    "718": {
+      "name": "AdjustmentType",
+      "type": "int"
+    },
+    "719": {
+      "name": "ContraryInstructionIndicator",
+      "type": "Boolean"
+    },
+    "720": {
+      "name": "PriorSpreadIndicator",
+      "type": "Boolean"
+    },
+    "721": {
+      "name": "PosMaintRptID",
+      "type": "String"
+    },
+    "722": {
+      "name": "PosMaintStatus",
+      "type": "int"
+    },
+    "723": {
+      "name": "PosMaintResult",
+      "type": "int"
+    },
+    "724": {
+      "name": "PosReqType",
+      "type": "int"
+    },
+    "725": {
+      "name": "ResponseTransportType",
+      "type": "int"
+    },
+    "726": {
+      "name": "ResponseDestination",
+      "type": "String"
+    },
+    "727": {
+      "name": "TotalNumPosReports",
+      "type": "int"
+    },
+    "728": {
+      "name": "PosReqResult",
+      "type": "int"
+    },
+    "729": {
+      "name": "PosReqStatus",
+      "type": "int"
+    },
+    "730": {
+      "name": "SettlPrice",
+      "type": "Price"
+    },
+    "731": {
+      "name": "SettlPriceType",
+      "type": "int"
+    },
+    "732": {
+      "name": "UnderlyingSettlPrice",
+      "type": "Price"
+    },
+    "733": {
+      "name": "UnderlyingSettlPriceType",
+      "type": "int"
+    },
+    "734": {
+      "name": "PriorSettlPrice",
+      "type": "Price"
+    },
+    "735": {
+      "name": "NoQuoteQualifiers",
+      "type": "NumInGroup"
+    },
+    "736": {
+      "name": "AllocSettlCurrency",
+      "type": "Currency"
+    },
+    "737": {
+      "name": "AllocSettlCurrAmt",
+      "type": "Amt"
+    },
+    "738": {
+      "name": "InterestAtMaturity",
+      "type": "Amt"
+    },
+    "739": {
+      "name": "LegDatedDate",
+      "type": "LocalMktDate"
+    },
+    "740": {
+      "name": "LegPool",
+      "type": "String"
+    },
+    "741": {
+      "name": "AllocInterestAtMaturity",
+      "type": "Amt"
+    },
+    "742": {
+      "name": "AllocAccruedInterestAmt",
+      "type": "Amt"
+    },
+    "743": {
+      "name": "DeliveryDate",
+      "type": "LocalMktDate"
+    },
+    "744": {
+      "name": "AssignmentMethod",
+      "type": "char"
+    },
+    "745": {
+      "name": "AssignmentUnit",
+      "type": "Qty"
+    },
+    "746": {
+      "name": "OpenInterest",
+      "type": "Amt"
+    },
+    "747": {
+      "name": "ExerciseMethod",
+      "type": "char"
+    },
+    "748": {
+      "name": "TotNumTradeReports",
+      "type": "int"
+    },
+    "749": {
+      "name": "TradeRequestResult",
+      "type": "int"
+    },
+    "750": {
+      "name": "TradeRequestStatus",
+      "type": "int"
+    },
+    "751": {
+      "name": "TradeReportRejectReason",
+      "type": "int"
+    },
+    "752": {
+      "name": "SideMultiLegReportingType",
+      "type": "int"
+    },
+    "753": {
+      "name": "NoPosAmt",
+      "type": "NumInGroup"
+    },
+    "754": {
+      "name": "AutoAcceptIndicator",
+      "type": "Boolean"
+    },
+    "755": {
+      "name": "AllocReportID",
+      "type": "String"
+    },
+    "756": {
+      "name": "NoNested2PartyIDs",
+      "type": "NumInGroup"
+    },
+    "757": {
+      "name": "Nested2PartyID",
+      "type": "String"
+    },
+    "758": {
+      "name": "Nested2PartyIDSource",
+      "type": "char"
+    },
+    "759": {
+      "name": "Nested2PartyRole",
+      "type": "int"
+    },
+    "760": {
+      "name": "Nested2PartySubID",
+      "type": "String"
+    },
+    "761": {
+      "name": "BenchmarkSecurityIDSource",
+      "type": "String"
+    },
+    "762": {
+      "name": "SecuritySubType",
+      "type": "String"
+    },
+    "763": {
+      "name": "UnderlyingSecuritySubType",
+      "type": "String"
+    },
+    "764": {
+      "name": "LegSecuritySubType",
+      "type": "String"
+    },
+    "765": {
+      "name": "AllowableOneSidednessPct",
+      "type": "Percentage"
+    },
+    "766": {
+      "name": "AllowableOneSidednessValue",
+      "type": "Amt"
+    },
+    "767": {
+      "name": "AllowableOneSidednessCurr",
+      "type": "Currency"
+    },
+    "768": {
+      "name": "NoTrdRegTimestamps",
+      "type": "NumInGroup"
+    },
+    "769": {
+      "name": "TrdRegTimestamp",
+      "type": "UTCTimestamp"
+    },
+    "770": {
+      "name": "TrdRegTimestampType",
+      "type": "int"
+    },
+    "771": {
+      "name": "TrdRegTimestampOrigin",
+      "type": "String"
+    },
+    "772": {
+      "name": "ConfirmRefID",
+      "type": "String"
+    },
+    "773": {
+      "name": "ConfirmType",
+      "type": "int"
+    },
+    "774": {
+      "name": "ConfirmRejReason",
+      "type": "int"
+    },
+    "775": {
+      "name": "BookingType",
+      "type": "int"
+    },
+    "776": {
+      "name": "IndividualAllocRejCode",
+      "type": "int"
+    },
+    "777": {
+      "name": "SettlInstMsgID",
+      "type": "String"
+    },
+    "778": {
+      "name": "NoSettlInst",
+      "type": "NumInGroup"
+    },
+    "779": {
+      "name": "LastUpdateTime",
+      "type": "UTCTimestamp"
+    },
+    "780": {
+      "name": "AllocSettlInstType",
+      "type": "int"
+    },
+    "781": {
+      "name": "NoSettlPartyIDs",
+      "type": "NumInGroup"
+    },
+    "782": {
+      "name": "SettlPartyID",
+      "type": "String"
+    },
+    "783": {
+      "name": "SettlPartyIDSource",
+      "type": "char"
+    },
+    "784": {
+      "name": "SettlPartyRole",
+      "type": "int"
+    },
+    "785": {
+      "name": "SettlPartySubID",
+      "type": "String"
+    },
+    "786": {
+      "name": "SettlPartySubIDType",
+      "type": "int"
+    },
+    "787": {
+      "name": "DlvyInstType",
+      "type": "char"
+    },
+    "788": {
+      "name": "TerminationType",
+      "type": "int"
+    },
+    "789": {
+      "name": "NextExpectedMsgSeqNum",
+      "type": "SeqNum"
+    },
+    "790": {
+      "name": "OrdStatusReqID",
+      "type": "String"
+    },
+    "791": {
+      "name": "SettlInstReqID",
+      "type": "String"
+    },
+    "792": {
+      "name": "SettlInstReqRejCode",
+      "type": "int"
+    },
+    "793": {
+      "name": "SecondaryAllocID",
+      "type": "String"
+    },
+    "794": {
+      "name": "AllocReportType",
+      "type": "int"
+    },
+    "795": {
+      "name": "AllocReportRefID",
+      "type": "String"
+    },
+    "796": {
+      "name": "AllocCancReplaceReason",
+      "type": "int"
+    },
+    "797": {
+      "name": "CopyMsgIndicator",
+      "type": "Boolean"
+    },
+    "798": {
+      "name": "AllocAccountType",
+      "type": "int"
+    },
+    "799": {
+      "name": "OrderAvgPx",
+      "type": "Price"
+    },
+    "800": {
+      "name": "OrderBookingQty",
+      "type": "Qty"
+    },
+    "801": {
+      "name": "NoSettlPartySubIDs",
+      "type": "NumInGroup"
+    },
+    "802": {
+      "name": "NoPartySubIDs",
+      "type": "NumInGroup"
+    },
+    "803": {
+      "name": "PartySubIDType",
+      "type": "int"
+    },
+    "804": {
+      "name": "NoNestedPartySubIDs",
+      "type": "NumInGroup"
+    },
+    "805": {
+      "name": "NestedPartySubIDType",
+      "type": "int"
+    },
+    "806": {
+      "name": "NoNested2PartySubIDs",
+      "type": "NumInGroup"
+    },
+    "807": {
+      "name": "Nested2PartySubIDType",
+      "type": "int"
+    },
+    "808": {
+      "name": "AllocIntermedReqType",
+      "type": "int"
+    },
+    "810": {
+      "name": "UnderlyingPx",
+      "type": "Price"
+    },
+    "811": {
+      "name": "PriceDelta",
+      "type": "float"
+    },
+    "812": {
+      "name": "ApplQueueMax",
+      "type": "int"
+    },
+    "813": {
+      "name": "ApplQueueDepth",
+      "type": "int"
+    },
+    "814": {
+      "name": "ApplQueueResolution",
+      "type": "int"
+    },
+    "815": {
+      "name": "ApplQueueAction",
+      "type": "int"
+    },
+    "816": {
+      "name": "NoAltMDSource",
+      "type": "NumInGroup"
+    },
+    "817": {
+      "name": "AltMDSourceID",
+      "type": "String"
+    },
+    "818": {
+      "name": "SecondaryTradeReportID",
+      "type": "String"
+    },
+    "819": {
+      "name": "AvgPxIndicator",
+      "type": "int"
+    },
+    "820": {
+      "name": "TradeLinkID",
+      "type": "String"
+    },
+    "821": {
+      "name": "OrderInputDevice",
+      "type": "String"
+    },
+    "822": {
+      "name": "UnderlyingTradingSessionID",
+      "type": "String"
+    },
+    "823": {
+      "name": "UnderlyingTradingSessionSubID",
+      "type": "String"
+    },
+    "824": {
+      "name": "TradeLegRefID",
+      "type": "String"
+    },
+    "825": {
+      "name": "ExchangeRule",
+      "type": "String"
+    },
+    "826": {
+      "name": "TradeAllocIndicator",
+      "type": "int"
+    },
+    "827": {
+      "name": "ExpirationCycle",
+      "type": "int"
+    },
+    "828": {
+      "name": "TrdType",
+      "type": "int"
+    },
+    "829": {
+      "name": "TrdSubType",
+      "type": "int"
+    },
+    "830": {
+      "name": "TransferReason",
+      "type": "String"
+    },
+    "832": {
+      "name": "TotNumAssignmentReports",
+      "type": "int"
+    },
+    "833": {
+      "name": "AsgnRptID",
+      "type": "String"
+    },
+    "834": {
+      "name": "ThresholdAmount",
+      "type": "PriceOffset"
+    },
+    "835": {
+      "name": "PegMoveType",
+      "type": "int"
+    },
+    "836": {
+      "name": "PegOffsetType",
+      "type": "int"
+    },
+    "837": {
+      "name": "PegLimitType",
+      "type": "int"
+    },
+    "838": {
+      "name": "PegRoundDirection",
+      "type": "int"
+    },
+    "839": {
+      "name": "PeggedPrice",
+      "type": "Price"
+    },
+    "840": {
+      "name": "PegScope",
+      "type": "int"
+    },
+    "841": {
+      "name": "DiscretionMoveType",
+      "type": "int"
+    },
+    "842": {
+      "name": "DiscretionOffsetType",
+      "type": "int"
+    },
+    "843": {
+      "name": "DiscretionLimitType",
+      "type": "int"
+    },
+    "844": {
+      "name": "DiscretionRoundDirection",
+      "type": "int"
+    },
+    "845": {
+      "name": "DiscretionPrice",
+      "type": "Price"
+    },
+    "846": {
+      "name": "DiscretionScope",
+      "type": "int"
+    },
+    "847": {
+      "name": "TargetStrategy",
+      "type": "int"
+    },
+    "848": {
+      "name": "TargetStrategyParameters",
+      "type": "String"
+    },
+    "849": {
+      "name": "ParticipationRate",
+      "type": "Percentage"
+    },
+    "850": {
+      "name": "TargetStrategyPerformance",
+      "type": "float"
+    },
+    "851": {
+      "name": "LastLiquidityInd",
+      "type": "int"
+    },
+    "852": {
+      "name": "PublishTrdIndicator",
+      "type": "Boolean"
+    },
+    "853": {
+      "name": "ShortSaleReason",
+      "type": "int"
+    },
+    "854": {
+      "name": "QtyType",
+      "type": "int"
+    },
+    "855": {
+      "name": "SecondaryTrdType",
+      "type": "int"
+    },
+    "856": {
+      "name": "TradeReportType",
+      "type": "int"
+    },
+    "857": {
+      "name": "AllocNoOrdersType",
+      "type": "int"
+    },
+    "858": {
+      "name": "SharedCommission",
+      "type": "Amt"
+    },
+    "859": {
+      "name": "ConfirmReqID",
+      "type": "String"
+    },
+    "860": {
+      "name": "AvgParPx",
+      "type": "Price"
+    },
+    "861": {
+      "name": "ReportedPx",
+      "type": "Price"
+    },
+    "862": {
+      "name": "NoCapacities",
+      "type": "NumInGroup"
+    },
+    "863": {
+      "name": "OrderCapacityQty",
+      "type": "Qty"
+    },
+    "864": {
+      "name": "NoEvents",
+      "type": "NumInGroup"
+    },
+    "865": {
+      "name": "EventType",
+      "type": "int"
+    },
+    "866": {
+      "name": "EventDate",
+      "type": "LocalMktDate"
+    },
+    "867": {
+      "name": "EventPx",
+      "type": "Price"
+    },
+    "868": {
+      "name": "EventText",
+      "type": "String"
+    },
+    "869": {
+      "name": "PctAtRisk",
+      "type": "Percentage"
+    },
+    "870": {
+      "name": "NoInstrAttrib",
+      "type": "NumInGroup"
+    },
+    "871": {
+      "name": "InstrAttribType",
+      "type": "int"
+    },
+    "872": {
+      "name": "InstrAttribValue",
+      "type": "String"
+    },
+    "873": {
+      "name": "DatedDate",
+      "type": "LocalMktDate"
+    },
+    "874": {
+      "name": "InterestAccrualDate",
+      "type": "LocalMktDate"
+    },
+    "875": {
+      "name": "CPProgram",
+      "type": "int"
+    },
+    "876": {
+      "name": "CPRegType",
+      "type": "String"
+    },
+    "877": {
+      "name": "UnderlyingCPProgram",
+      "type": "String"
+    },
+    "878": {
+      "name": "UnderlyingCPRegType",
+      "type": "String"
+    },
+    "879": {
+      "name": "UnderlyingQty",
+      "type": "Qty"
+    },
+    "880": {
+      "name": "TrdMatchID",
+      "type": "String"
+    },
+    "881": {
+      "name": "SecondaryTradeReportRefID",
+      "type": "String"
+    },
+    "882": {
+      "name": "UnderlyingDirtyPrice",
+      "type": "Price"
+    },
+    "883": {
+      "name": "UnderlyingEndPrice",
+      "type": "Price"
+    },
+    "884": {
+      "name": "UnderlyingStartValue",
+      "type": "Amt"
+    },
+    "885": {
+      "name": "UnderlyingCurrentValue",
+      "type": "Amt"
+    },
+    "886": {
+      "name": "UnderlyingEndValue",
+      "type": "Amt"
+    },
+    "887": {
+      "name": "NoUnderlyingStips",
+      "type": "NumInGroup"
+    },
+    "888": {
+      "name": "UnderlyingStipType",
+      "type": "String"
+    },
+    "889": {
+      "name": "UnderlyingStipValue",
+      "type": "String"
+    },
+    "890": {
+      "name": "MaturityNetMoney",
+      "type": "Amt"
+    },
+    "891": {
+      "name": "MiscFeeBasis",
+      "type": "int"
+    },
+    "892": {
+      "name": "TotNoAllocs",
+      "type": "int"
+    },
+    "893": {
+      "name": "LastFragment",
+      "type": "Boolean"
+    },
+    "894": {
+      "name": "CollReqID",
+      "type": "String"
+    },
+    "895": {
+      "name": "CollAsgnReason",
+      "type": "int"
+    },
+    "896": {
+      "name": "CollInquiryQualifier",
+      "type": "int"
+    },
+    "897": {
+      "name": "NoTrades",
+      "type": "NumInGroup"
+    },
+    "898": {
+      "name": "MarginRatio",
+      "type": "Percentage"
+    },
+    "899": {
+      "name": "MarginExcess",
+      "type": "Amt"
+    },
+    "900": {
+      "name": "TotalNetValue",
+      "type": "Amt"
+    },
+    "901": {
+      "name": "CashOutstanding",
+      "type": "Amt"
+    },
+    "902": {
+      "name": "CollAsgnID",
+      "type": "String"
+    },
+    "903": {
+      "name": "CollAsgnTransType",
+      "type": "int"
+    },
+    "904": {
+      "name": "CollRespID",
+      "type": "String"
+    },
+    "905": {
+      "name": "CollAsgnRespType",
+      "type": "int"
+    },
+    "906": {
+      "name": "CollAsgnRejectReason",
+      "type": "int"
+    },
+    "907": {
+      "name": "CollAsgnRefID",
+      "type": "String"
+    },
+    "908": {
+      "name": "CollRptID",
+      "type": "String"
+    },
+    "909": {
+      "name": "CollInquiryID",
+      "type": "String"
+    },
+    "910": {
+      "name": "CollStatus",
+      "type": "int"
+    },
+    "911": {
+      "name": "TotNumReports",
+      "type": "int"
+    },
+    "912": {
+      "name": "LastRptRequested",
+      "type": "Boolean"
+    },
+    "913": {
+      "name": "AgreementDesc",
+      "type": "String"
+    },
+    "914": {
+      "name": "AgreementID",
+      "type": "String"
+    },
+    "915": {
+      "name": "AgreementDate",
+      "type": "LocalMktDate"
+    },
+    "916": {
+      "name": "StartDate",
+      "type": "LocalMktDate"
+    },
+    "917": {
+      "name": "EndDate",
+      "type": "LocalMktDate"
+    },
+    "918": {
+      "name": "AgreementCurrency",
+      "type": "Currency"
+    },
+    "919": {
+      "name": "DeliveryType",
+      "type": "int"
+    },
+    "920": {
+      "name": "EndAccruedInterestAmt",
+      "type": "Amt"
+    },
+    "921": {
+      "name": "StartCash",
+      "type": "Amt"
+    },
+    "922": {
+      "name": "EndCash",
+      "type": "Amt"
+    },
+    "923": {
+      "name": "UserRequestID",
+      "type": "String"
+    },
+    "924": {
+      "name": "UserRequestType",
+      "type": "int"
+    },
+    "925": {
+      "name": "NewPassword",
+      "type": "String"
+    },
+    "926": {
+      "name": "UserStatus",
+      "type": "int"
+    },
+    "927": {
+      "name": "UserStatusText",
+      "type": "String"
+    },
+    "928": {
+      "name": "StatusValue",
+      "type": "int"
+    },
+    "929": {
+      "name": "StatusText",
+      "type": "String"
+    },
+    "930": {
+      "name": "RefCompID",
+      "type": "String"
+    },
+    "931": {
+      "name": "RefSubID",
+      "type": "String"
+    },
+    "932": {
+      "name": "NetworkResponseID",
+      "type": "String"
+    },
+    "933": {
+      "name": "NetworkRequestID",
+      "type": "String"
+    },
+    "934": {
+      "name": "LastNetworkResponseID",
+      "type": "String"
+    },
+    "935": {
+      "name": "NetworkRequestType",
+      "type": "int"
+    },
+    "936": {
+      "name": "NoCompIDs",
+      "type": "NumInGroup"
+    },
+    "937": {
+      "name": "NetworkStatusResponseType",
+      "type": "int"
+    },
+    "938": {
+      "name": "NoCollInquiryQualifier",
+      "type": "NumInGroup"
+    },
+    "939": {
+      "name": "TrdRptStatus",
+      "type": "int"
+    },
+    "940": {
+      "name": "AffirmStatus",
+      "type": "int"
+    },
+    "941": {
+      "name": "UnderlyingStrikeCurrency",
+      "type": "Currency"
+    },
+    "942": {
+      "name": "LegStrikeCurrency",
+      "type": "Currency"
+    },
+    "943": {
+      "name": "TimeBracket",
+      "type": "String"
+    },
+    "944": {
+      "name": "CollAction",
+      "type": "int"
+    },
+    "945": {
+      "name": "CollInquiryStatus",
+      "type": "int"
+    },
+    "946": {
+      "name": "CollInquiryResult",
+      "type": "int"
+    },
+    "947": {
+      "name": "StrikeCurrency",
+      "type": "Currency"
+    },
+    "948": {
+      "name": "NoNested3PartyIDs",
+      "type": "NumInGroup"
+    },
+    "949": {
+      "name": "Nested3PartyID",
+      "type": "String"
+    },
+    "950": {
+      "name": "Nested3PartyIDSource",
+      "type": "char"
+    },
+    "951": {
+      "name": "Nested3PartyRole",
+      "type": "int"
+    },
+    "952": {
+      "name": "NoNested3PartySubIDs",
+      "type": "NumInGroup"
+    },
+    "953": {
+      "name": "Nested3PartySubID",
+      "type": "String"
+    },
+    "954": {
+      "name": "Nested3PartySubIDType",
+      "type": "int"
+    },
+    "955": {
+      "name": "LegContractSettlMonth",
+      "type": "MonthYear"
+    },
+    "956": {
+      "name": "LegInterestAccrualDate",
+      "type": "LocalMktDate"
+    }
+  }
+}

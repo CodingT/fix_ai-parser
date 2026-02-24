@@ -1,0 +1,4 @@
+This is not a FIX message at all, it's just a regular log line without the 8=FIX prefix.
+Hopefully the parser ignores this.
+8=FIX.4.2|9=12|35=0|MALFORMED|10=011|
+Some binary noise: ؀

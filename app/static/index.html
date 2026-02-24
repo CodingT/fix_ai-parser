@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIX Parser</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css?v=1.2">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <h1>FIX<span class="subtitle">Message Parser & Analyzer</span></h1>
+            </div>
+            <div class="version-badge">v0.1</div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Panel: Input -->
+            <section class="panel input-panel">
+                <div class="panel-header">
+                    <h2>Input Panel</h2>
+                    <div class="header-actions">
+                        <button id="btn-sample" class="btn btn-secondary btn-sm">Load Sample</button>
+                    </div>
+                </div>
+                <div class="input-area">
+                    <textarea id="fix-input"
+                        placeholder="Paste raw FIX messages here... (supports SOH, pipe, and caret delimiters)&#10;Example: 8=FIX.4.2|9=178|35=D|49=SENDER|56=TARGET..."></textarea>
+                </div>
+                <div class="action-bar">
+                    <div class="action-left">
+                        <label for="file-upload" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" />
+                            </svg>
+                            Upload File
+                        </label>
+                        <input type="file" id="file-upload" accept=".txt,.log,.fix" hidden>
+                        <span id="file-name" class="file-name"></span>
+                    </div>
+                    <div class="action-right">
+                        <button id="btn-clear" class="btn btn-secondary">Clear</button>
+                        <button id="btn-parse" class="btn btn-primary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12l5 5L20 7" />
+                            </svg>
+                            Parse
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom Section: Timeline & Detail -->
+            <div class="bottom-section">
+                <!-- Timeline Panel -->
+                <section class="panel timeline-panel">
+                    <div class="panel-header">
+                        <h2>Timeline Panel</h2>
+                        <span class="badge" id="message-count">0 messages</span>
+                    </div>
+                    <div class="table-container">
+                        <table id="timeline-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Time</th>
+                                    <th>Sender</th>
+                                    <th>Target</th>
+                                    <th>Message Type</th>
+                                    <th>Summary</th>
+                                </tr>
+                            </thead>
+                            <tbody id="timeline-body">
+                                <tr class="empty-row">
+                                    <td colspan="6">No data. Paste text or upload a file to begin.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Detail Panel -->
+                <section class="panel detail-panel">
+                    <div class="panel-header">
+                        <h2>Detail Panel</h2>
+                        <div class="detail-actions">
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="skip-common">
+                                <span class="slider"></span>
+                                <span class="toggle-label">Skip Common (8,9,10)</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table id="detail-table">
+                            <thead>
+                                <tr>
+                                    <th>Tag</th>
+                                    <th>Description</th>
+                                    <th>Value</th>
+                                    <th>Value Description</th>
+                                </tr>
+                            </thead>
+                            <tbody id="detail-body">
+                                <tr class="empty-row">
+                                    <td colspan="4">Select a message from the timeline to view details.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- AI Analysis Panel -->
+            <section class="panel ai-panel hidden" id="ai-panel">
+                <div class="panel-header">
+                    <div class="header-left">
+                        <h2>AI Analysis</h2>
+                        <span id="ai-provider-badge" class="badge badge-ai">Loading...</span>
+                    </div>
+                    <div class="header-actions">
+                        <select id="analysis-type" class="select-sm">
+                            <option value="session_summary">Session Summary</option>
+                            <option value="anomaly_scan">Anomaly Scan</option>
+                            <option value="reject_explainer">Reject Explainer</option>
+                            <option value="lifecycle_trace">Lifecycle Trace</option>
+                        </select>
+                        <button id="btn-analyze" class="btn btn-primary btn-sm">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            Analyse
+                        </button>
+                    </div>
+                </div>
+                <div class="ai-content">
+                    <div id="anomaly-container" class="anomaly-container hidden">
+                        <div class="anomaly-header">⚠ Anomalies Detected</div>
+                        <div id="anomaly-list" class="anomaly-list"></div>
+                    </div>
+                    <div class="ai-output-container">
+                        <div class="ai-output-header">💬 AI Insights</div>
+                        <div id="ai-output" class="ai-output">
+                            Click 'Analyse' to get deep insights into this FIX session.
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content" id="toast-message">Notification</div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading-overlay hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

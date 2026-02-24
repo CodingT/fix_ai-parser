@@ -1,0 +1,17 @@
+# Environments
+.env
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/

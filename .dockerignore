@@ -1,0 +1,12 @@
+.env
+.venv
+venv
+__pycache__
+.pytest_cache
+*.pyc
+.git
+.gitignore
+Dockerfile
+README.md
+project_plan
+tests
